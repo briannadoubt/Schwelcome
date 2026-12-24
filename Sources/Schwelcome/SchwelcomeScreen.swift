@@ -111,7 +111,7 @@ public struct SchwelcomeScreen: View {
             titleView
             
             VStack(alignment: .leading, spacing: 24) {
-                features
+                featureViews
             }
             .padding(.leading)
             
